@@ -1,0 +1,13 @@
+# Secrets
+.env
+
+# Python environment
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
